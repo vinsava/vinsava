@@ -1,16 +1,22 @@
-## Hi there 👋
+# Vinsava
 
-<!--
-**vinsava/vinsava** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Language learning apps with teacher-led video lessons.**
 
-Here are some ideas to get you started:
+Vinsava builds mobile apps for learning **English** and **Turkish**. In every lesson a real teacher explains the topic on video, then learners practise with vocabulary and pronunciation, simple grammar, listening, games, role-play and speaking practice with speech recognition. Each level ends with a certificate.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Vinsava was founded by teacher Elham Yaghoubi.
+
+## Our apps
+
+| App | Who it is for | Levels |
+|---|---|---|
+| Learn Turkish | Adults and teens | A1 (more coming) |
+| English for adults | Adults and teens | A1 to A2 |
+| English for kids | Children | Beginner |
+
+## Links
+
+- Website: [vinsava.com](https://vinsava.com)
+- Facebook: [Vinsava](https://www.facebook.com/profile.php?id=61596861887123)
+- X: [@elinguaapp](https://x.com/elinguaapp)
+- Pinterest: [vinsava_com](https://www.pinterest.com/vinsava_com/)
